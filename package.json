@@ -1,0 +1,52 @@
+{
+  "name": "p5-paper-shaders",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "./dist/p5-paper-shaders.umd.cjs",
+  "module": "./dist/p5-paper-shaders.js",
+  "keywords": [
+    "p5.js",
+    "paper-shaders",
+    "shaders"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/p5-paper-shaders.js",
+      "require": "./dist/p5-paper-shaders.umd.cjs"
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:app": "BUILD_APP=true vite build",
+    "preview": "vite preview"
+  },
+  "peerDependencies": {
+    "p5": "^1.11.2"
+  },
+  "dependencies": {
+    "@paper-design/shaders": "latest"
+  },
+  "devDependencies": {
+    "p5": "^1.11.2",
+    "vite": "^6.0.0"
+  },
+  "overrides": {
+    "esbuild": "^0.25.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tudi2d/p5-paper-shaders.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "description": "Adapter library for using Paper Shaders with p5.js"
+}
