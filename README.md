@@ -1,6 +1,8 @@
-# p5-paper-shaders
+# Paper Shaders in p5.js 
 
-A lightweight adapter library for using [Paper Shaders](https://github.com/paper-design/shaders) with [p5.js](https://p5js.org/).
+https://github.com/user-attachments/assets/0a41cd53-e3d3-4424-af00-dc5cdd8d7645
+
+A lightweight library for using [Paper Shaders](https://github.com/paper-design/shaders) with [p5.js](https://p5js.org/).
 
 This library makes it easy to use the beautiful, high-quality shaders from the Paper Design library directly in your p5.js sketches.
 
