@@ -1,6 +1,8 @@
-# Paper Shaders in p5.js 
+# paper shaders in p5.js | demo & library
 
 https://github.com/user-attachments/assets/0a41cd53-e3d3-4424-af00-dc5cdd8d7645
+
+[![NPM](https://nodei.co/npm/p5-paper-shaders.svg?color=lightgrey)](https://nodei.co/npm/p5-paper-shaders/)
 
 A lightweight library for using [Paper Shaders](https://github.com/paper-design/shaders) with [p5.js](https://p5js.org/).
 
